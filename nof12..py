@@ -1,0 +1,5 @@
+rows=int(input("enter the value :"))
+coloums=int(input("enter the 2 value"))
+for rows in range (1,6,1)
+print()
+for coloums in range()

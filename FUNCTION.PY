@@ -1,0 +1,1 @@
+def add_tow_number( input1,input2)
